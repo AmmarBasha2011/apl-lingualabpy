@@ -3,7 +3,7 @@
  "package": "lingualabpy",
  "version": "1.0.0",
  "title": "مكتبة lingualabpy للغة APL",
- "description": "مكتبة lingualabpy للغة APL. كلمات عربية للغة APL تلف حزمة lingualabpy.",
+ "description": "أدوات تحليل الصوت من مختبر LINGUA بأسماء عربية: قياس النغمة والحركات الصوتية.",
  "entry": "lingualabpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
